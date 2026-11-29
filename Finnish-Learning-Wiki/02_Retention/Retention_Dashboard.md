@@ -1,3 +1,13 @@
+## 2026-11-29 RETENTION_SESSION result
+
+- Completed all six required stages.
+- Final corrected recall: `Jos en ehdi tarkistaa kaikkia liitoksia ennen tapaamista, minun täytyy pyytää kollegaani tarkistamaan ne huomenna.`
+- Priorities: `täytyy + infinitive`, `pyytää kollegaani`, `en ehtinyt + infinitive`, `ennen + genitive + -minen`, object/partitive forms, and spelling.
+- The six retention stages were completed, but the protocol target of two new active chunks was not achieved; none is falsely credited.
+- Mastery remains CONSOLIDATING.
+- Canonical record: `03_Sessions/2026-11-29_Session_Record.md`.
+- Next session: FULL_LESSON with four new active chunks, interleaved retention.
+
 ## 2026-11-22 RETENTION_SESSION result
 
 - Completed all six required stages.
