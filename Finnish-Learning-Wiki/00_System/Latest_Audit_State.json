@@ -1,16 +1,11 @@
 {
   "schema": "audit-state-v5",
-  "generated_at_utc": "2026-11-29T17:39:30.819734+00:00",
-  "audit_status": "FAIL",
-  "validator_exit_code": 1,
+  "generated_at_utc": "2026-11-29T17:40:17.981390+00:00",
+  "audit_status": "PASS",
+  "validator_exit_code": 0,
   "validator_error": false,
-  "failure_count": 1,
-  "failed_checks": [
-    {
-      "check": "Canonical session records",
-      "detail": "2026-11-29_Session_Record.md: Session Result missing ### Chunk Decisions"
-    }
-  ],
+  "failure_count": 0,
+  "failed_checks": [],
   "warning_count": 0,
   "warnings": [],
   "latest_session": "2026-11-29_Session_Record.md",
