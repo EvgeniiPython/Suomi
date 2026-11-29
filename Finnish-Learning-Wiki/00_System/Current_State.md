@@ -1,3 +1,16 @@
+## Последняя сессия — 29.11.2026 (RETENTION_SESSION, COMPLETED)
+
+- Выполнены 6 обязательных stages; continuation не требуется.
+- Практика: объяснение задержки, проверка чертежей и соединений, 3D-модель, просьба коллеге, сроки.
+- Final corrected recall: `Jos en ehdi tarkistaa kaikkia liitoksia ennen tapaamista, minun täytyy pyytää kollegaani tarkistamaan ne huomenna.`
+- Приоритеты: `täytyy + infinitive` (`pyytää`); `pyytää kollegaani`; `en ehtinyt + infinitive`; `ennen + genitive + -minen`; partitive/object forms; spelling.
+- Retention stages завершены, однако два новых активных chunks не были освоены и не засчитываются. Следующий FULL_LESSON должен включить 4 новых chunks согласно протоколу.
+- Mastery остаётся CONSOLIDATING; исправления внутри занятия не считаются delayed mastery.
+- Canonical record: `03_Sessions/2026-11-29_Session_Record.md`.
+- `lesson_status = COMPLETED`; `continuation_required = NO`.
+
+---
+
 ## Последняя сессия — 22.11.2026 (RETENTION_SESSION, COMPLETED)
 
 - Выполнены 6 обязательных stages; continuation не требуется.
