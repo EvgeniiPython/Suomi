@@ -40,6 +40,18 @@ completed_stages: retrieval, controlled_speaking, finnish_dialogue, error_repair
 missing_stages: none
 continuation_required: NO
 
+### Chunk Decisions
+
+candidate: `ennen + genitive + -minen`
+decision: KEEP
+reason: Practiced and corrected in independent work-context outputs; continued delayed consolidation needed.
+next_action: Delayed recall in next FULL_LESSON.
+
+candidate: `minun täytyy + infinitive`
+decision: KEEP
+reason: Used in the final challenge, but infinitive selection after `täytyy` required correction.
+next_action: Mixed-context delayed recall.
+
 ### Acquisition note
 The RETENTION_SESSION stages were completed, but the protocol's target of two independently acquired new active chunks was not fulfilled in this session. No new chunks are falsely credited. Acquisition should be addressed in the next FULL_LESSON; this does not invalidate the completed retention stages.
 
