@@ -1,34 +1,33 @@
 # Today
 
 ## Runtime selection
-```text
+```
 last_session_type: RETENTION_SESSION
-next_session_type: RETENTION_SESSION
+next_session_type: FULL_LESSON
 continuation_required: NO
 resume_stage: NONE
 ```
 
-The 2026-11-24 RETENTION_SESSION is COMPLETED (6/6 required stages). No continuation is required.
+The 2026-11-29 RETENTION_SESSION is COMPLETED (6/6 required stages). No continuation is required. The protocol target of two new active chunks was not achieved; no new chunks are credited.
 
 ## Completed session
-Canonical record: `03_Sessions/2026-11-24_Session_Record.md`
+Canonical record: `03_Sessions/2026-11-29_Session_Record.md`
 
 ## Objective achieved
-Workplace speaking practice: model readiness, checking joints and drawings, deadline communication, requesting a colleague's help, and sending drawings to the client.
+Workplace speaking: finishing a 3D model, checking joints and drawings, explaining a delay, asking a colleague for help, and sending drawings to a client.
 
 ## Evidence and remaining focus
-- Final corrected recall: `Ennen piirustusten lähettämistä asiakkaalle minun täytyy varmistaa, että malli on tarkistettu.`
-- Priority review: object/partitive forms (`kaikkia piirustuksia`, `pari liitosta`, `tarkistaa sen`).
-- `täytyy + infinitive`: `minun täytyy varmistaa`.
+- Correct final recall: `Jos en ehdi tarkistaa kaikkia liitoksia ennen tapaamista, minun täytyy pyytää kollegaani tarkistamaan ne huomenna.`
+- Priority: `täytyy + infinitive` (`pyytää`, not `pyydän` after `täytyy`).
+- `en ehtinyt + A-infinitive`: `en ehtinyt lähettää`.
+- `pyytää kollegaani + infinitive`.
 - `ennen + genitive + -minen`: `ennen piirustusten lähettämistä`.
-- `saada ... valmiiksi` and `varmistaa, että ... on tarkistettu` need delayed sampling.
-- Mastery remains CONSOLIDATING; immediate repair is not delayed mastery.
+- Object/partitive selection: `kaikkia liitoksia/piirustuksia`.
+- Spelling: `tarkistaa`, `piirustusten`, `huolellisesti`.
+- Mastery remains CONSOLIDATING; repairs during the lesson are not delayed mastery.
 
 ## Next route
-Run RETENTION_SESSION next with blind recall of object/partitive forms, `täytyy + infinitive`, `ennen + genitive + -minen`, `saada ... valmiiksi`, passive verification, and changed-context workplace dialogue.
-
-## Acquisition
-Two chunks retained for delayed testing: `saada ... valmiiksi`; `varmistaa, että ...`.
+FULL_LESSON. Introduce four genuinely new active chunks, and interleave the above weak/consolidating targets.
 
 ## Session record
-`03_Sessions/2026-11-24_Session_Record.md`
+`03_Sessions/2026-11-29_Session_Record.md`
