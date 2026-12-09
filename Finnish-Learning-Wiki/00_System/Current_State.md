@@ -1,3 +1,17 @@
+## Последняя сессия — 09.12.2026 (FULL_LESSON, COMPLETED)
+
+- Выполнены все 8 обязательных stages; continuation не требуется.
+- Практика: проверка 3D-модели и чертежей, несоответствие балки чертежу, исправление модели, просьба коллеге, сообщение о готовности и отправка чертежей клиенту.
+- Четыре новых chunks введены и отработаны: `varmistaa, että kaikki mitat ovat oikein`; `yksi palkki ei vastaa piirustusta`; `Voisitko tarkistaa ... ennen ...?`; `Ilmoitan ..., kun työ on valmis`. Evidence mixed; оставить ACTIVE / CONSOLIDATING до delayed recall.
+- Final corrected recall: `Jos huomaan virheen yhdessä liitoksessa, korjaan ensin 3D-mallin. Sen jälkeen tarkistan kaikki piirustukset ja ilmoitan kollegalle, kun työ on valmis.`
+- Приоритеты: `jos huomaan ... korjaan ...`; total vs partitive object; `pyytää kollegaani`; plural agreement `piirustukset ovat valmiit`; spelling.
+- Mastery остаётся CONSOLIDATING; исправления внутри занятия не считаются delayed mastery.
+- Canonical record: `03_Sessions/2026-12-09_Session_Record.md`.
+- `lesson_status = COMPLETED`; `continuation_required = NO`.
+- Следующий маршрут: RETENTION_SESSION D+1 10.12.2026; D+3 12.12.2026; D+7 16.12.2026; D+14 23.12.2026.
+
+---
+
 ## Последняя сессия — 29.11.2026 (RETENTION_SESSION, COMPLETED)
 
 - Выполнены 6 обязательных stages; continuation не требуется.
