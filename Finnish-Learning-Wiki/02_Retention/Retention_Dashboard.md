@@ -1,3 +1,15 @@
+## 2026-12-09 FULL_LESSON result
+
+- Completed all eight required stages.
+- Workplace speaking: checking a 3D model and drawings, identifying a beam/drawing mismatch, correcting the model, asking a colleague for help, and sending corrected drawings to the client.
+- Four new active chunks were introduced and practiced: `varmistaa, että kaikki mitat ovat oikein`; `yksi palkki ei vastaa piirustusta`; `Voisitko tarkistaa ... ennen ...?`; `Ilmoitan ..., kun työ on valmis`.
+- Evidence is mixed; all four remain active / consolidating pending delayed recall. No same-session repair is counted as delayed mastery.
+- Priority review: `jos huomaan ... korjaan ...`; total vs partitive objects; `pyytää kollegaani`; `piirustukset ovat valmiit`; `ennen piirustusten lähettämistä); `tarkistamisen jälkeen`.
+- Final corrected recall: `Jos huomaan virheen yhdessä liitoksessa, korjaan ensin 3D-mallin. Sen jälkeen tarkistan kaikki piirustukset ja ilmoitan kollegalle, kun työ on valmis.`
+- Mastery remains CONSOLIDATING.
+- Canonical record: `03_Sessions/2026-12-09_Session_Record.md`.
+- Next review: D+1 2026-12-10; D+3 2026-12-12; D+7 2026-12-16; D+14 2026-12-23.
+
 ## 2026-11-29 RETENTION_SESSION result
 
 - Completed all six required stages.
