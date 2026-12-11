@@ -1,6 +1,6 @@
 {
   "schema": "audit-state-v5",
-  "generated_at_utc": "2026-12-09T12:26:21.160295+00:00",
+  "generated_at_utc": "2026-12-11T07:25:36.223941+00:00",
   "audit_status": "PASS",
   "validator_exit_code": 0,
   "validator_error": false,
@@ -8,18 +8,16 @@
   "failed_checks": [],
   "warning_count": 0,
   "warnings": [],
-  "latest_session": "2026-12-09_Session_Record.md",
+  "latest_session": "2026-12-11_Session_Record.md",
   "latest_session_schema_status": "CANONICAL_V2",
-  "latest_canonical_session": "2026-12-09_Session_Record.md",
-  "session_type": "FULL_LESSON",
+  "latest_canonical_session": "2026-12-11_Session_Record.md",
+  "session_type": "RETENTION_SESSION",
   "lesson_status": "COMPLETED",
   "protocol_status": "COMPLETED",
-  "required_stage_count": 8,
-  "completed_stage_count": 8,
+  "required_stage_count": 6,
+  "completed_stage_count": 6,
   "required_stages": [
     "retrieval",
-    "listening_speaking",
-    "deep_processing",
     "controlled_speaking",
     "finnish_dialogue",
     "error_repair_second_chance",
@@ -29,5 +27,5 @@
   "missing_stages": [],
   "continuation_required": "NO",
   "resume_stage": "none",
-  "runtime_action": "Run normal FULL_LESSON runtime selection."
+  "runtime_action": "Run normal RETENTION_SESSION runtime selection."
 }
