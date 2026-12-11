@@ -1,4 +1,18 @@
-## Последняя сессия — 09.12.2026 (FULL_LESSON, COMPLETED)
+## Последняя сессия — 11.12.2026 (RETENTION_SESSION, COMPLETED)
+
+- Выполнены все 6 обязательных stages; D+1 retention от 10.12 завершён с задержкой в один день.
+- Практика: несоответствие балки чертежу, проверка размеров и соединения, помощь коллеги, сроки и сообщение клиенту.
+- Самостоятельный финальный recall после практики: `Jos huomaan, että palkki ei vastaa piirustusta, ensin tarkistan liitos.`; `Jos en ehdi saada piirustukset valmiiksi, pyydän kollegaani auttamaan minua.`; `Jos työ ei ole valmiin ennen määräaikaa, ilmoitan asiakkaalle ja ehdotan uutta päivämäärää.`
+- Исправленные версии: `Jos huomaan, että palkki ei vastaa piirustusta, tarkistan ensin liitoksen.`; `Jos en ehdi saada piirustuksia valmiiksi, pyydän kollegaani auttamaan minua.`; `Jos työ ei ole valmis ennen määräaikaa, ilmoitan asiakkaalle ja ehdotan uutta päivämäärää.`
+- Два новых chunks: `Jos se ei toimi...` и `Ehdotan uutta päivämäärää.`; второй самостоятельно использован правильно, первый требует delayed retest.
+- Приоритеты: total vs partitive object, отрицательная форма `ei toimi`, `työ on valmis`, порядок слов `tarkistan ensin / pyydän ensin`, spelling.
+- Mastery остаётся CONSOLIDATING; исправления внутри занятия не считаются delayed mastery.
+- Canonical record: `03_Sessions/2026-12-11_Session_Record.md`.
+- Следующий маршрут: RETENTION_SESSION D+3 12.12.2026; D+7 16.12.2026; D+14 23.12.2026.
+
+---
+
+## Предыдущая сессия — 09.12.2026 (FULL_LESSON, COMPLETED)
 
 - Выполнены все 8 обязательных stages; continuation не требуется.
 - Практика: проверка 3D-модели и чертежей, несоответствие балки чертежу, исправление модели, просьба коллеге, сообщение о готовности и отправка чертежей клиенту.
