@@ -1,3 +1,18 @@
+## 2026-12-11 RETENTION_SESSION result
+
+- Completed all six required stages.
+- D+1 retrieval for the 2026-12-09 FULL_LESSON was completed one day later than scheduled.
+- Workplace speaking: beam/drawing mismatch, dimensions and joint checks, asking a colleague for help, deadline risk, and proposing a new client date.
+- Final corrected recall:
+  - `Jos huomaan, että palkki ei vastaa piirustusta, tarkistan ensin liitoksen.`
+  - `Jos en ehdi saada piirustuksia valmiiksi, pyydän kollegaani auttamaan minua.`
+  - `Jos työ ei ole valmis ennen määräaikaa, ilmoitan asiakkaalle ja ehdotan uutta päivämäärää.`
+- Two new chunks introduced: `Jos se ei toimi...` and `Ehdotan uutta päivämäärää.`; the latter was used correctly in final recall, while the former requires an independent delayed retest.
+- Priority review: total vs partitive objects, negative verb form `ei toimi`, predicate `työ on valmis`, and word order `tarkistan ensin / pyydän ensin`.
+- Mastery remains CONSOLIDATING; same-session repair is not delayed mastery.
+- Canonical record: `03_Sessions/2026-12-11_Session_Record.md`.
+- Next review: D+3 2026-12-12; D+7 2026-12-16; D+14 2026-12-23.
+
 ## 2026-12-09 FULL_LESSON result
 
 - Completed all eight required stages.
@@ -35,16 +50,10 @@
 ## Due now
 
 ```text
-D+7 overdue — 2026-11-14
+D+3 transfer scheduled — 2026-12-12
 ```
 
-The 2026-11-15 RETENTION_SESSION was completed (6/6 required stages). The next delayed D+7 check from the 2026-11-08 session is overdue and remains to be tested without hints.
-
-## Upcoming
-
-| Date | Interval | Session type | Task | Priority |
-|---|---|---|---|---|
-| Next session | overdue D+7 | RETENTION_SESSION | Blind recall of `ennen + genitive + -minen`, object cases after negative/unfinished actions, infinitive government after `pyytää` vs `ehtiä`, and `minun täytyy + infinitive` in fresh work contexts | High |
+The D+1 check for the 2026-12-09 FULL_LESSON was completed on 2026-12-11. The next check remains scheduled for 2026-12-12.
 
 ## Current retention focus
 
