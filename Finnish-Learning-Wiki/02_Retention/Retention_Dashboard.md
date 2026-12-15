@@ -1,3 +1,14 @@
+## 2026-12-15 RETENTION_SESSION result
+
+- Completed all six required stages. The D+3 transfer originally scheduled for 2026-12-12 was completed on 2026-12-15.
+- Workplace speaking: explaining a steel-joint / drawing mismatch, checking the complete 3D model, and communicating a delay to a client.
+- Final corrected recall: `Vaikka 3D-malli on jo tehty, en voi lähettää piirustuksia, koska minun täytyy tarkistaa kaikki liitokset.`
+- Two new chunks introduced and promoted to active / consolidating: `vaikka + clause` and `koska + clause`; both were used by the learner in connected speech and final recall.
+- Priority review: total vs partitive objects (`kaikki liitokset` vs `kaikkia liitoksia`), `minun täytyy + infinitive`, negative verb form `ei toimi`, and spelling.
+- Mastery remains CONSOLIDATING; same-session repair is not delayed mastery.
+- Canonical record: `03_Sessions/2026-12-15_Session_Record.md`.
+- Next review: D+7 free mini-text 2026-12-16; D+14 delayed sampling 2026-12-23 if still needed.
+
 ## 2026-12-11 RETENTION_SESSION result
 
 - Completed all six required stages.
@@ -12,14 +23,13 @@
 - Mastery remains CONSOLIDATING; same-session repair is not delayed mastery.
 - Canonical record: `03_Sessions/2026-12-11_Session_Record.md`.
 - Next review: D+3 2026-12-12; D+7 2026-12-16; D+14 2026-12-23.
-
 ## 2026-12-09 FULL_LESSON result
 
 - Completed all eight required stages.
 - Workplace speaking: checking a 3D model and drawings, identifying a beam/drawing mismatch, correcting the model, asking a colleague for help, and sending corrected drawings to the client.
 - Four new active chunks were introduced and practiced: `varmistaa, että kaikki mitat ovat oikein`; `yksi palkki ei vastaa piirustusta`; `Voisitko tarkistaa ... ennen ...?`; `Ilmoitan ..., kun työ on valmis`.
 - Evidence is mixed; all four remain active / consolidating pending delayed recall. No same-session repair is counted as delayed mastery.
-- Priority review: `jos huomaan ... korjaan ...`; total vs partitive objects; `pyytää kollegaani`; `piirustukset ovat valmiit`; `ennen piirustusten lähettämistä); `tarkistamisen jälkeen`.
+- Priority review: `jos huomaan ... korjaan ...`; total vs partitive objects; `pyytää kollegaani`; `piirustukset ovat valmiit`; `ennen piirustusten lähettämistä`; `tarkistamisen jälkeen`.
 - Final corrected recall: `Jos huomaan virheen yhdessä liitoksessa, korjaan ensin 3D-mallin. Sen jälkeen tarkistan kaikki piirustukset ja ilmoitan kollegalle, kun työ on valmis.`
 - Mastery remains CONSOLIDATING.
 - Canonical record: `03_Sessions/2026-12-09_Session_Record.md`.
@@ -50,10 +60,10 @@
 ## Due now
 
 ```text
-D+3 transfer scheduled — 2026-12-12
+D+7 free mini-text — 2026-12-16
 ```
 
-The D+1 check for the 2026-12-09 FULL_LESSON was completed on 2026-12-11. The next check remains scheduled for 2026-12-12.
+The D+3 transfer from the 2026-12-09 FULL_LESSON was completed on 2026-12-15 (three days later than scheduled). The next check is the D+7 free mini-text on 2026-12-16.
 
 ## Current retention focus
 
@@ -63,6 +73,8 @@ The D+1 check for the 2026-12-09 FULL_LESSON was completed on 2026-12-11. The ne
 - `pyytää minua + -maan/-mään`, especially `pyysi / pyytää`
 - `sen / sitä`, `ne / niitä`
 - Conditional polarity: `jos ehdin` vs `jos en ehdi`
+- Total vs partitive object selection: `tarkistan kaikki liitokset` vs `en ole tarkistanut kaikkia liitoksia`
+- New connectors: `vaikka + clause` and `koska + clause`
 - Time expressions: `lounaan jälkeen`, `ennen lounasta`, `ennen työpäivän loppua`
 - `ennen + genitive + -minen`, e.g. `ennen piirustusten lähettämistä` — priority review
 - Professional vocabulary and spelling: `kokoonpanopiirustukset`, `3D-malli`, `tuotantoon`, `huolellisesti`
@@ -70,8 +82,8 @@ The D+1 check for the 2026-12-09 FULL_LESSON was completed on 2026-12-11. The ne
 ## 2026-11-15 RETENTION_SESSION result
 
 - Completed all six required stages in a guided speaking-first practice.
-- Correct outputs include `Eilen pomo pyysi minua lähettämään piirustukset asiakkaalle lounaan jälkeen.`, `Jos ehdin saada piirustukset valmiiksi ennen lounasta, lounaan jälkeen autan kollegaani.`, and `Eilen en ehtinyt lähettää piirustuksia asiakkaalle.`
-- Final corrected recall: `Jos en ehdi tarkistaa piirustuksia, pyydän kollegaani auttamaan minua.` and `Minun täytyy lähettää piirustukset asiakkaalle ennen työpäivän loppua.`
+- Correct outputs include `Eilen pomo pyysi minua lähettämään piirustukset asiakkaalle lounaan jälkeen.`, `Jos ehdin saada piirustukset valmiiksi ennen lounasta, lounaan jälkeen autan kollegaani.`, and `Eilen en ehtinyt lähettää piirustuksia asiakkaalle.`.
+- Final corrected recall: `Jos en ehdi tarkistaa piirustuksia, pyydän kollegaani auttamaan minua.` and `Minun täytyy lähettää piirustukset asiakkaalle ennen työpäivän loppua.`.
 - `ennen + genitive + -minen` required repeated hints and an explicit model; this pattern remains weak / priority review.
 - Partitive object after `en ehdi tarkistaa` was corrected and then reproduced correctly in final recall.
 - `pyysi minua + -maan/-mään` vs `en ehtinyt + A-infinitive` needs further unprompted sampling.
