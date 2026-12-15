@@ -66,8 +66,9 @@ En ehdi tarkistaa kaikkia piirustuksia, koska minulla on paljon töitä.
 **Meaning:** потому что  
 **Type:** grammar / connector  
 **Priority:** high  
-**Status:** candidate  
-**Source:** Pitkä työpäivä
+**Status:** selected — introduced and promoted to active / consolidating on 2026-12-15  
+**Source:** Pitkä työpäivä; RETENTION_SESSION 2026-12-15  
+**Notes:** Used in connected workplace speech and final recall; delayed unprompted retest remains due.
 
 #### 2. vaikka + clause
 
@@ -77,8 +78,9 @@ Vaikka minulla on kiire, tarkistan piirustukset huolellisesti.
 **Meaning:** хотя / несмотря на то что  
 **Type:** grammar / connector  
 **Priority:** high  
-**Status:** candidate  
-**Source:** Pitkä työpäivä
+**Status:** selected — introduced and promoted to active / consolidating on 2026-12-15  
+**Source:** Pitkä työpäivä; RETENTION_SESSION 2026-12-15  
+**Notes:** Used in final challenge and final recall; delayed unprompted retest remains due.
 
 #### 3. kun olen + participle
 
