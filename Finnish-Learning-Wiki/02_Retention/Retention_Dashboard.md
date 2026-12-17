@@ -65,6 +65,17 @@ D+7 free mini-text — 2026-12-16
 
 The D+3 transfer from the 2026-12-09 FULL_LESSON was completed on 2026-12-15 (three days later than scheduled). The next check is the D+7 free mini-text on 2026-12-16.
 
+## 2026-12-17 RETENTION_SESSION result
+
+- Completed all six required stages; D+7 free mini-text was completed one day after its scheduled date.
+- Workplace speaking: explaining model changes, checking a steel joint, deciding whether drawings can be sent, and communicating with a colleague/client.
+- Final recall independently reproduced `minun täytyy tarkistaa koko malli`, `lisää virheitä`, and a sentence with `vaikka` and `uskon, että`.
+- New active/consolidating chunk: `Olen samaa mieltä / En ole samaa mieltä`; both polarities were used independently in a workplace discussion.
+- Priority review: modal + infinitive (`voimme lähettää`), passive perfect (`ei ole tehty muutoksia`), object cases, spelling, and `vaikka/koska` transfer.
+- Mastery remains CONSOLIDATING; same-session repairs are not delayed mastery.
+- Canonical record: `03_Sessions/2026-12-17_Session_Record.md`.
+- Next review: D+14 delayed sampling 2026-12-23.
+
 ## Current retention focus
 
 - `saada + object + valmiiksi`
