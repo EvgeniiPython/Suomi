@@ -1,3 +1,16 @@
+## Последняя сессия — 17.12.2026 (RETENTION_SESSION, COMPLETED)
+
+- Выполнены все 6 обязательных stages; D+7 free mini-text от 16.12 завершён 17.12.
+- Практика: объяснение изменений в 3D-модели, проверка соединений, готовность чертежей к отправке, согласие/несогласие в рабочем обсуждении.
+- Финальный recall: `Minun täytyy tarkistaa koko malli.`; `Jos löydän lisää virheitä, pyydän kollegaa auttamaan.`; `Vaikka meillä on vähän aikaa, uskon, että saamme työn valmiiksi tänään.`
+- Новый chunk: `Olen samaa mieltä / En ole samaa mieltä`; обе формы использованы самостоятельно в рабочем контексте. Статус ACTIVE / CONSOLIDATING.
+- Приоритеты: modal + infinitive (`voimme lähettää`), passive perfect (`siinä ei ole tehty muutoksia`), total vs partitive object, `vaikka/koska`, spelling.
+- Mastery остаётся CONSOLIDATING; исправления внутри занятия не считаются delayed mastery.
+- Canonical record: `03_Sessions/2026-12-17_Session_Record.md`.
+- Следующий контроль: RETENTION_SESSION D+14, 23.12.2026.
+
+---
+
 ## Последняя сессия — 11.12.2026 (RETENTION_SESSION, COMPLETED)
 
 - Выполнены все 6 обязательных stages; D+1 retention от 10.12 завершён с задержкой в один день.
