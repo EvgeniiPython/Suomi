@@ -1,3 +1,12 @@
+## 2026-12-29 FULL_LESSON result
+
+- Eight stages conducted; listening adapted to written comprehension, audio not verified.
+- Four active / consolidating expressions: `ottaa huomioon`, `riippua jostakin`, `selvittää asia`, `päästä yhteisymmärrykseen`.
+- Evidence 2/3; independent recall mixed; no STABLE claim.
+- Priorities: negative perfect, passive pluperfect, total/partitive object, modal infinitive, elative government.
+- Canonical record: `03_Sessions/2026-12-29_Session_Record.md`.
+- Next RETENTION_SESSION 2026-12-30; D+3 2027-01-01; D+7 2027-01-05; D+14 2027-01-12. Carry forward unverified D+14 due 2026-12-23.
+
 ## Последняя сессия — 17.12.2026 (RETENTION_SESSION, COMPLETED)
 
 - Выполнены все 6 обязательных stages; D+7 free mini-text от 16.12 завершён 17.12.
