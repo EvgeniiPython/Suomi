@@ -2,30 +2,20 @@
 
 ## Runtime selection
 ```
-last_session_type: RETENTION_SESSION
-last_session_date: 2026-12-17
+last_session_type: FULL_LESSON
+last_session_date: 2026-12-29
 next_session_type: RETENTION_SESSION
-next_session_date: 2026-12-23
+next_session_date: 2026-12-30
 continuation_required: NO
 resume_stage: NONE
 ```
 
-The D+7 free mini-text scheduled for 2026-12-16 was completed on 2026-12-17. All six required RETENTION_SESSION stages were completed. No continuation is required.
+## 2026-12-29 FULL_LESSON result
 
-## Completed session
-Canonical record: `03_Sessions/2026-12-17_Session_Record.md`
+- Eight stages conducted; listening adapted to written comprehension, audio not verified.
+- Four active / consolidating expressions: `ottaa huomioon`, `riippua jostakin`, `selvittää asia`, `päästä yhteisymmärrykseen`.
+- Evidence 2/3; independent recall mixed; no STABLE claim.
+- Priorities: negative perfect, passive pluperfect, total/partitive object, modal infinitive, elative government.
+- Canonical record: `03_Sessions/2026-12-29_Session_Record.md`.
+- Next RETENTION_SESSION 2026-12-30; D+3 2027-01-01; D+7 2027-01-05; D+14 2027-01-12. Carry forward unverified D+14 due 2026-12-23.
 
-## Objective achieved
-Workplace speaking: explaining model changes, deciding which model can be approved, communicating readiness and delays, and expressing agreement/disagreement in a meeting.
-
-## Evidence and remaining focus
-- Final recall: `Minun täytyy tarkistaa koko malli.`; `Jos löydän lisää virheitä, pyydän kollegaa auttamaan.`; `Vaikka meillä on vähän aikaa, uskon, että saamme työn valmiiksi tänään.`
-- New active chunk: `Olen samaa mieltä / En ole samaa mieltä`; both forms were independently used in a workplace context.
-- Priority: modal + infinitive (`voimme lähettää`), passive perfect (`siinä ei ole tehty muutoksia`), total vs partitive objects, spelling, and connectors `vaikka` / `koska`.
-- Mastery remains CONSOLIDATING; same-session repairs are not delayed mastery.
-
-## Next route
-RETENTION_SESSION / D+14 delayed sampling on 2026-12-23.
-
-## Session record
-`03_Sessions/2026-12-17_Session_Record.md`
