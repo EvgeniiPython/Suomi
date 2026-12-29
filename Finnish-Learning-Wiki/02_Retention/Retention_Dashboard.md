@@ -1,3 +1,12 @@
+## 2026-12-29 FULL_LESSON result
+
+- Eight stages conducted; listening adapted to written comprehension, audio not verified.
+- Four active / consolidating expressions: `ottaa huomioon`, `riippua jostakin`, `selvittää asia`, `päästä yhteisymmärrykseen`.
+- Evidence 2/3; independent recall mixed; no STABLE claim.
+- Priorities: negative perfect, passive pluperfect, total/partitive object, modal infinitive, elative government.
+- Canonical record: `03_Sessions/2026-12-29_Session_Record.md`.
+- Next RETENTION_SESSION 2026-12-30; D+3 2027-01-01; D+7 2027-01-05; D+14 2027-01-12. Carry forward unverified D+14 due 2026-12-23.
+
 ## 2026-12-15 RETENTION_SESSION result
 
 - Completed all six required stages. The D+3 transfer originally scheduled for 2026-12-12 was completed on 2026-12-15.
@@ -60,7 +69,7 @@
 ## Due now
 
 ```text
-D+7 free mini-text — 2026-12-16
+D+14 overdue — 2026-12-23 (not separately verified); D+1 — 2026-12-30
 ```
 
 The D+3 transfer from the 2026-12-09 FULL_LESSON was completed on 2026-12-15 (three days later than scheduled). The next check is the D+7 free mini-text on 2026-12-16.
